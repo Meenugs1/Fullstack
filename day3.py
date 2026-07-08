@@ -128,23 +128,74 @@ from os import write
 # print(even_odd(10))
 # print(even_odd(11))
 
-meenu = lambda x:"Even" if x%2==0 else "Odd"
-print(meenu(10))
-print(meenu(7))
+# meenu = lambda x:"Even" if x%2==0 else "Odd"
+# print(meenu(10))
+# print(meenu(7))
 
-upper = lambda x:x.upper()
-print(upper("hello students"))
+# upper = lambda x:x.upper()
+# print(upper("hello students"))
 
-lower = lambda x:x.lower()
-print(lower("HELLO STUDENTS"))
+# lower = lambda x:x.lower()
+# print(lower("HELLO STUDENTS"))
 
-text = lambda name:name.upper() 
-print(text("meenu"))
+# text = lambda name:name.upper() 
+# print(text("meenu"))
 
-file = open("student.txt")
-file = write("hello.txt")
-file.close()
-file=open("student.txt","r")
-data=file.read()
-print(data)
-file.close()
+# file = open("student.txt","w")
+# file.write("Hello, students!")
+# file.close()
+
+# print("Data written to the file successfully.")
+
+# file=open("student.txt","r")
+# data=file.read()
+# print(data)
+# file.close()
+
+# file = open("student.txt","a")
+# file.write("Welcome to the world of programming!")
+# file.close()
+
+# print("Data appended to the file successfully.")
+
+# file=open("student.txt","r")
+# print(file.read())
+# file.close()
+
+# try:
+#     a=10
+#     b=0
+#     print(a/b)
+# except:
+#     print("something went wrong")
+
+# try:
+#     num=int(input("Enter a number:"))
+#     print(num)
+# except ValueError:
+#     print("only numbers are allowed")
+
+# try:
+#     a=int(input("enter A:"))
+#     b=int(input("enter B:"))
+#     print(a/b)
+# except ZeroDivisionError:
+#     print("cannot divide by zero")
+# except ValueError:
+#     print("enter only numbers")
+
+# try:
+#     file=open("data.txt")
+#     print(file.read())
+# except:
+#     print("file error")
+
+# finally:
+#     print("program completed")
+
+try:
+    print(10/2)
+except:
+    print("error")
+else:
+    print("success")
