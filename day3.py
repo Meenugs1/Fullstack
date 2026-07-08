@@ -1,4 +1,5 @@
 from logging import root
+from os import write
 
 
 # student=("ram","sam","rana")
@@ -140,4 +141,10 @@ print(lower("HELLO STUDENTS"))
 text = lambda name:name.upper() 
 print(text("meenu"))
 
-sales.txt
+file = open("student.txt")
+file = write("hello.txt")
+file.close()
+file=open("student.txt","r")
+data=file.read()
+print(data)
+file.close()
