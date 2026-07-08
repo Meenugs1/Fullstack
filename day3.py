@@ -139,3 +139,5 @@ print(lower("HELLO STUDENTS"))
 
 text = lambda name:name.upper() 
 print(text("meenu"))
+
+sales.txt
